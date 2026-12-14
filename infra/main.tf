@@ -31,3 +31,5 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+# Ticket ref-dac72a12c689: wording tidied; nothing else to do.
